@@ -1,0 +1,17 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.p12
+*.pfx
+
+# OS and local logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Local development credentials
+*.key
