@@ -44,13 +44,17 @@ A MERN Stack recruitment platform with AI-powered resume analysis, chatbot assis
 
 [![Source code](https://img.shields.io/badge/Source%20Code-HireSmart%20AI-15803D?style=flat-square&logo=github&logoColor=white)](https://github.com/anastai8704/HireSmart-AI)
 
-### HomeServX — Home Service Booking Platform
+### [HomeServX — Home Service Booking Platform](https://github.com/anastai8704/Homeservx-Project-Sem2-150)
 
 An academic team project connecting customers with home service providers, with service booking, worker assignment and online payments.
 
 **My contribution:** Razorpay payment gateway integration and project documentation.
 
 **Stack:** MERN Stack · Razorpay
+
+### [DevOps Lab — Cloud Computing Practicals](https://github.com/anastai8704/Devops-Practicals-Sem2-150)
+
+Academic exercises covering Python, Docker containerization and a Jenkins CI/CD demonstration.
 
 ## Certifications
 
