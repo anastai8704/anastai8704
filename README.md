@@ -46,7 +46,7 @@ A MERN Stack recruitment platform with AI-powered resume analysis, chatbot assis
 
 [![Source code](https://img.shields.io/badge/Source%20Code-HireSmart%20AI-15803D?style=flat-square&logo=github&logoColor=white)](https://github.com/anastai8704/HireSmart-AI)
 
-### [HomeServX — Home Service Booking Platform](https://github.com/anastai8704/Homeservx-Project-Sem2-150)
+### [HomeServX — Home Service Booking Platform](https://github.com/anastai8704/HomeServX)
 
 An academic team project connecting customers with home service providers, with service booking, worker assignment and online payments.
 
@@ -54,9 +54,9 @@ An academic team project connecting customers with home service providers, with 
 
 **Stack:** MERN Stack · Razorpay · Cloudinary
 
-**Engineering evidence:** Payment verification, role-based access and [CI workflow](https://github.com/anastai8704/Homeservx-Project-Sem2-150/actions/workflows/dependency-audit.yml).
+**Engineering evidence:** Payment verification, role-based access and [CI workflow](https://github.com/anastai8704/HomeServX/actions/workflows/dependency-audit.yml).
 
-### [DevOps Lab — Cloud Computing Practicals](https://github.com/anastai8704/Devops-Practicals-Sem2-150)
+### [DevOps Lab — Cloud Computing Practicals](https://github.com/anastai8704/DevOps-Lab)
 
 Academic exercises covering Python, Docker containerization and a Jenkins CI/CD demonstration.
 
@@ -64,12 +64,12 @@ Academic exercises covering Python, Docker containerization and a Jenkins CI/CD 
 
 | Repository | Focus |
 | --- | --- |
-| [ASP.NET Core MVC](https://github.com/anastai8704/Asp.Net-Practicals-Sem2-150) | C# web development |
-| [Laravel](https://github.com/anastai8704/Laravel-Practicals-Sem2-150) | PHP web development |
-| [Flutter & Dart](https://github.com/anastai8704/Cross-Platform-Mobile-Application-Development-using-Flutter-Practicals-Sem3-150) | Cross-platform app development |
-| [Data Analytics](https://github.com/anastai8704/Data-Analytics-Visualization-Practicals-Sem3-150) | Python data preparation and visualization |
-| [Machine Learning](https://github.com/anastai8704/Machine-Learning-Practicals-Sem3-150) | Academic ML exercises |
-| [Drone Technologies](https://github.com/anastai8704/Drone-Technologies-Practicals-Sem-3-150) | Academic firmware exercises based on upstream Magis |
+| [ASP.NET Core MVC](https://github.com/anastai8704/ASP-NET-Core-Lab) | C# web development |
+| [Laravel](https://github.com/anastai8704/Laravel-Lab) | PHP web development |
+| [Flutter & Dart](https://github.com/anastai8704/Flutter-Lab) | Cross-platform app development |
+| [Data Analytics](https://github.com/anastai8704/Data-Analytics-Lab) | Python data preparation and visualization |
+| [Machine Learning](https://github.com/anastai8704/Machine-Learning-Lab) | Academic ML exercises |
+| [Drone Technologies](https://github.com/anastai8704/Drone-Technology-Lab) | Academic firmware exercises based on upstream Magis |
 
 ## Certifications
 
